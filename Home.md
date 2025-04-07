@@ -11,16 +11,10 @@
 
 # GDD Template
 
-Adaptado do [original](https://github.com/allefrodrigo/gdd-template para utilização do Wiki
+Adaptado do [original] (https://github.com/allefrodrigo/gdd-template) para utilização do Wiki
 
 # Sumário
--   [Home](https://github.com/Blackszz/GDD-Amostra/wiki)
-    -   [GDD Template](https://github.com/Blackszz/GDD-Amostra/wiki#gdd-template) </br>
-    -   [Objetivo](https://github.com/Blackszz/GDD-Amostra/wiki#objetivo)
-    -   [Para quem é destinado](https://github.com/Blackszz/GDD-Amostra/wiki#para-quem-%C3%A9-destinado)
-    -   [Estrutura do Documento](https://github.com/Blackszz/GDD-Amostra/wiki#estrutura-do-documento)
-    -   [Como Utilizar](https://github.com/Blackszz/GDD-Amostra/wiki#como-utilizar)
-    -   [Sumário](https://github.com/Blackszz/GDD-Amostra/wiki#sum%C3%A1rio)
+
 -   [1. Informações Gerais](https://github.com/Blackszz/GDD-Amostra/wiki/1.-Informa%C3%A7%C3%B5es-Gerais)</br>
     -   [1. Informações Gerais](https://github.com/Blackszz/GDD-Amostra/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#1-informa%C3%A7%C3%B5es-gerais)
     -   [1.1. Título do Jogo](https://github.com/Blackszz/GDD-Amostra/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#11-t%C3%ADtulo-do-jogo)
